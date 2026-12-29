@@ -1,0 +1,13 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="anoteleia" format="2">
+  <advance width="155"/>
+  <unicode hex="0387"/>
+  <outline>
+    <contour>
+      <point x="208" y="304" type="line"/>
+      <point x="231" y="396" type="line"/>
+      <point x="115" y="396" type="line"/>
+      <point x="93" y="304" type="line"/>
+    </contour>
+  </outline>
+</glyph>

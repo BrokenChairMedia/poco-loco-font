@@ -1,0 +1,32 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="omega" format="2">
+  <advance width="781"/>
+  <unicode hex="03C9"/>
+  <anchor x="518" y="532" name="top"/>
+  <anchor x="385" y="-22" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="72" y="0" type="line"/>
+      <point x="332" y="0" type="line"/>
+      <point x="398" y="37" type="line"/>
+      <point x="448" y="0" type="line"/>
+      <point x="707" y="0" type="line"/>
+      <point x="775" y="57" type="line"/>
+      <point x="869" y="451" type="line"/>
+      <point x="836" y="501" type="line"/>
+      <point x="689" y="501" type="line"/>
+      <point x="713" y="448" type="line"/>
+      <point x="636" y="127" type="line"/>
+      <point x="495" y="122" type="line"/>
+      <point x="555" y="372" type="line"/>
+      <point x="403" y="372" type="line"/>
+      <point x="344" y="127" type="line"/>
+      <point x="205" y="122" type="line"/>
+      <point x="281" y="442" type="line"/>
+      <point x="330" y="501" type="line"/>
+      <point x="188" y="501" type="line"/>
+      <point x="128" y="451" type="line"/>
+      <point x="34" y="59" type="line"/>
+    </contour>
+  </outline>
+</glyph>

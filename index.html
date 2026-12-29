@@ -93,7 +93,16 @@
     #samples p:nth-child(4) { background: var(--red) }
     #samples p:nth-child(4) span { color: #fff199 }
     button[aria-pressed=true] { background: var(--gold); color: var(--ink) }
-    .letters { font-size: min(9vw, 6.5rem); margin-block: 1rem; word-break: break-all; letter-spacing: .03em }
+    .letters { font-size: min(7.5vw, 6rem); margin-block: 1rem 2rem; word-break: break-all; line-height: 1.2; letter-spacing: .03em }
+    #scripts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin-block: 1rem 2.5rem }
+    #scripts div { background: white; padding: 1.65em; min-width: 0 }
+    #scripts h3 { margin: 0 0 .7em; font-size: 1rem }
+    #scripts p { font-size: min(4vw, 3.2rem); line-height: 1.17; overflow-wrap: anywhere }
+    #scripts p:nth-of-type(2) { font-weight: 600 }
+    #scripts p:nth-of-type(3) { font-weight: 400 }
+    #scripts div:nth-child(2) { background: var(--ink); color: var(--gold) }
+    #scripts div:nth-child(3) { background: var(--red); color: var(--paper) }
+    #scripts div:nth-child(4) { background: var(--gold) }
     .times { margin-block: 0 2rem; padding: 0 }
     .times li { display: flex; justify-content: space-between; padding-block: .3em; border-bottom: 1px solid var(--rule); font-size: min(6.6vw, 4.3rem) }
     .times li:nth-child(2) { font-weight: 500 }
@@ -105,8 +114,8 @@
       .settings > label:first-child { grid-column: 1 / -1 }
     }
     @media (max-width: 43rem) {
-      .settings, #samples { grid-template-columns: minmax(0, 1fr); gap: .4rem }
-      #samples p { font-size: 7.6vw }
+      .settings, #samples, #scripts { grid-template-columns: minmax(0, 1fr); gap: .4rem }
+      #samples p, #scripts p { font-size: 7.6vw }
       nav { gap: .75rem }
       .row button { flex-grow: 1 }
       .letters { font-size: 9vw }
@@ -158,7 +167,7 @@ STREAM!</textarea>
         </div>
       </div>
       <div class="row">
-        <p id="coverage">This early build focuses on capitals, numbers and punctuation. Your browser fills in missing characters.</p>
+        <p id="coverage">Try upper and lowercase Latin, Greek and Cyrillic. Your browser fills in missing characters.</p>
         <label><input id="kerning" type="checkbox" checked>Kerning</label>
         <button type="button" aria-pressed="false" id="invert">Light background</button>
         <button type="reset">Reset</button>
@@ -178,8 +187,37 @@ STREAM!</textarea>
       </div>
     </section>
     <section aria-labelledby="letters-heading">
-      <h2 id="letters-heading">The first letters</h2>
-      <p class="type letters">ABCDEFGHIJKLM<br>NOPQRSTUVWXYZ<br>0123456789<br>! ? . , : + - /</p>
+      <h2 id="letters-heading">Uppercase and lowercase</h2>
+      <p class="type letters">ABCDEFGHIJKLM<br>abcdefghijklm<br>NOPQRSTUVWXYZ<br>nopqrstuvwxyz<br>0123456789<br>! ? . , : + - /</p>
+    </section>
+    <section aria-labelledby="scripts-heading">
+      <h2 id="scripts-heading">Mixed case on the grid</h2>
+      <div id="scripts">
+        <div>
+          <h3>Latin</h3>
+          <p class="type">Poco Loco</p>
+          <p class="type" lang="pl">Łódź – Gdańsk</p>
+          <p class="type" lang="tr">İzmir – Iğdır</p>
+        </div>
+        <div>
+          <h3>Modern Greek</h3>
+          <p class="type" lang="el">Πρώτος γύρος</p>
+          <p class="type" lang="el">Αθήνα – Πάτρα</p>
+          <p class="type" lang="el">Θεσσαλονίκη</p>
+        </div>
+        <div>
+          <h3>Cyrillic</h3>
+          <p class="type" lang="uk">Нічна гонка</p>
+          <p class="type" lang="uk">Київ – Львів</p>
+          <p class="type" lang="ru">Финишная прямая</p>
+        </div>
+        <div>
+          <h3>Bulgarian letterforms</h3>
+          <p class="type" lang="bg">Състезание</p>
+          <p class="type" lang="bg">София – Варна</p>
+          <p class="type" lang="bg">Първа обиколка</p>
+        </div>
+      </div>
     </section>
     <section aria-labelledby="results-heading">
       <h2 id="results-heading">Sample lap times</h2>

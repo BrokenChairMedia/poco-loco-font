@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="uni043B.loclBGR" format="2">
+  <advance width="580"/>
+  <outline>
+    <contour>
+      <point x="189" y="0" type="line"/>
+      <point x="382" y="382" type="line"/>
+      <point x="383" y="387" type="line"/>
+      <point x="391" y="0" type="line"/>
+      <point x="560" y="0" type="line"/>
+      <point x="549" y="501" type="line"/>
+      <point x="271" y="501" type="line"/>
+      <point x="20" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,20 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="gamma" format="2">
+  <advance width="553"/>
+  <unicode hex="03B3"/>
+  <anchor x="404" y="532" name="top"/>
+  <anchor x="237" y="-166" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="211" y="77" type="line"/>
+      <point x="158" y="-144" type="line"/>
+      <point x="324" y="-144" type="line"/>
+      <point x="377" y="77" type="line"/>
+      <point x="654" y="501" type="line"/>
+      <point x="481" y="501" type="line"/>
+      <point x="338" y="258" type="line"/>
+      <point x="313" y="501" type="line"/>
+      <point x="140" y="501" type="line"/>
+    </contour>
+  </outline>
+</glyph>

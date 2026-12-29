@@ -18,14 +18,15 @@ python -m http.server 8249 --bind 127.0.0.1
 
 Open [the local specimen](http://127.0.0.1:8249/). A fallback font can hide a missing build. Confirm that the browser actually loaded PocoLoco.woff2.
 
-Edit the master geometry in [draw.py](draw.py). It regenerates the UFO sources and designspace under `sources/`. Direct edits there will be overwritten. [build.py](build.py) compiles the installable and web fonts. Keep tool versions pinned. Compare files after a second clean build and report any differences.
+Edit the foundation in [draw.py](draw.py), the additional capitals in [alphabets.py](alphabets.py) and the lowercase in [lowercase.py](lowercase.py). [marks.py](marks.py) handles accents, attachment points and character mappings. [symbols.py](symbols.py) draws punctuation and signs. Running `python draw.py` regenerates the UFO sources and designspace under `sources/`. Direct edits there will be overwritten. [build.py](build.py) compiles the installable and web fonts. Keep tool versions pinned. Compare files after a second clean build and report any differences.
 
 ## Visual review
 
 - Compare P, O, C and L with the [official wordmark](https://pocoloco.app/assets/brand/poco-loco-wordmark-horizontal-v2.png). Keep that artwork outside this repository.
 - Read a race title, player name, lap count and time at 16, 20 and 96 pixels. Check the extremes and middle of both axes. Inspect tight pairs such as AV and LT, the open side of C and the distinction between O and zero.
 - Try both background colors, a narrow window and 200% zoom. Include before-and-after samples with the actual browser and operating system.
-- To refresh `specimen.png`, open the local page in Chromium at 1440 × 1000, device scale 1, with the default controls. Wait for the web font to load. Capture the element `#specimen` as a PNG. Keep the line breaks and emphasis in the four race phrases intact.
+- To refresh `specimen.png`, open the local page in Chromium at 1440 × 1000, device scale 1, with the default controls. Wait for the web font to load. Capture `#specimen` for `specimen.png` and `#scripts` for `scripts.png`. Keep the line breaks and emphasis in the four race phrases intact.
+- Check mixed case, including accents in composed and decomposed text, Greek σ and ς, Turkish İ and ı, and Bulgarian substitutions with `lang="bg"`. [check.py](check.py) lists the expected characters and language samples. Compare the rendered glyphs as well as their Unicode mappings.
 
 ## Pull requests
 

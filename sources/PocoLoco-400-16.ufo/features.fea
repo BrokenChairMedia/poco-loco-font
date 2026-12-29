@@ -1,9 +1,27 @@
 languagesystem DFLT dflt;
 languagesystem latn dflt;
+languagesystem grek dflt;
+languagesystem cyrl dflt;
+languagesystem cyrl BGR;
+feature locl {
+    script cyrl;
+    language BGR;
+    sub uni0433 by uni0433.loclBGR;
+    sub uni0434 by g;
+    sub uni0438 by u;
+    sub uni0439 by ubreve;
+    sub uni043B by uni043B.loclBGR;
+    sub uni043F by n;
+    sub uni0442 by m;
+    sub uni0446 by uni0446.loclBGR;
+    sub uni0448 by uni0448.loclBGR;
+} locl;
+@A = [A Alpha uni0410 Agrave Aacute Acircumflex Atilde Adieresis Aring Amacron Abreve Aogonek Alphatonos];
+@TVWY = [T V W Y Tau Upsilon uni0422 Yacute uni0162 Tcaron Wcircumflex Ycircumflex Ydieresis uni021A Upsilontonos Upsilondieresis];
 feature kern {
-    pos [T V W Y] [A] -40;
-    pos A [T V W Y] -36;
-    pos [V W Y T] [period comma] -48;
-    pos L [V W Y T] -52;
-    pos [F P] [A period comma] -30;
+    pos @TVWY @A -40;
+    pos @A @TVWY -36;
+    pos @TVWY [period comma] -48;
+    pos L @TVWY -52;
+    pos [F P] [@A period comma] -30;
 } kern;

@@ -2,9 +2,13 @@
 
 from pathlib import Path
 
-from fontTools.agl import UV2AGL
 from fontTools.designspaceLib import DesignSpaceDocument
 from ufoLib2 import Font
+
+from alphabets import cyrillic, greek, latin
+from lowercase import cyrillic_lowercase, greek_lowercase, latin_lowercase
+from marks import compose_letters, glyph_name
+from symbols import rect, symbols
 
 ROOT = Path(__file__).parent / "sources"
 FAMILY = "Poco Loco"
@@ -29,7 +33,7 @@ def master(weight, size):
     info.styleName = WEIGHTS[weight] + (" Small" if size == 16 else "")
     info.unitsPerEm = 1000
     info.ascender, info.descender, info.capHeight, info.xHeight = 850, -150, 700, 500
-    info.versionMajor, info.versionMinor = 0, 100
+    info.versionMajor, info.versionMinor = 0, 200
     info.openTypeNameDesigner = info.openTypeNameManufacturer = "Broken Chair Media"
     info.openTypeNameDesignerURL = info.openTypeNameManufacturerURL = URL
     info.openTypeNameLicense = "Released into the public domain under The Unlicense."
@@ -54,12 +58,15 @@ def master(weight, size):
     gap = 31 if small else 18
     notch = round(s * 0.25)
 
+    sketches = {}
+
     def put(char, width, *contours):
-        name = UV2AGL.get(ord(char), f"uni{ord(char):04X}") if len(char) == 1 else char
+        sketches[char] = (width, contours)
+        name = glyph_name(char) if len(char) == 1 else char
         glyph = font.newGlyph(name)
         if len(char) == 1:
             glyph.unicodes = [ord(char)]
-        nose = notch if char in {"P", "B", "D", "R", "L"} else 0
+        nose = notch if char in {"P", "B", "D", "R", "L", "Ŀ", "Ľ"} else 0
         glyph.width = round((width + gap + nose) * scale)
         pen = glyph.getPen()
         for points in contours:
@@ -527,16 +534,52 @@ def master(weight, size):
         ],
     )
     punctuation(put, box, hole, s, b)
+    latin(put, box, hole, sketches, s, b)
+    greek(put, box, hole, s, b)
+    cyrillic(put, box, hole, sketches, s, b)
+    symbols(put, box, hole, sketches, s, b)
+    latin_lowercase(put, box, hole, sketches, s, b)
+    greek_lowercase(put, box, hole, sketches, s, b)
+    cyrillic_lowercase(put, box, hole, sketches, s, b)
+    compose_letters(font, put, sketches, s, scale, gap)
     font.glyphOrder = list(font.keys())
-    font.features.text = """languagesystem DFLT dflt;
+
+    def with_accents(letters):
+        bases = {glyph_name(letter) for letter in letters}
+        return " ".join(
+            glyph.name
+            for glyph in font
+            if (glyph.components[0].baseGlyph if glyph.components else glyph.name)
+            in bases
+        )
+
+    font.features.text = f"""languagesystem DFLT dflt;
 languagesystem latn dflt;
-feature kern {
-    pos [T V W Y] [A] -40;
-    pos A [T V W Y] -36;
-    pos [V W Y T] [period comma] -48;
-    pos L [V W Y T] -52;
-    pos [F P] [A period comma] -30;
-} kern;
+languagesystem grek dflt;
+languagesystem cyrl dflt;
+languagesystem cyrl BGR;
+feature locl {{
+    script cyrl;
+    language BGR;
+    sub uni0433 by uni0433.loclBGR;
+    sub uni0434 by g;
+    sub uni0438 by u;
+    sub uni0439 by ubreve;
+    sub uni043B by uni043B.loclBGR;
+    sub uni043F by n;
+    sub uni0442 by m;
+    sub uni0446 by uni0446.loclBGR;
+    sub uni0448 by uni0448.loclBGR;
+}} locl;
+@A = [{with_accents("AΑА")}];
+@TVWY = [{with_accents("TVWYΤΥТ")}];
+feature kern {{
+    pos @TVWY @A -40;
+    pos @A @TVWY -36;
+    pos @TVWY [period comma] -48;
+    pos L @TVWY -52;
+    pos [F P] [@A period comma] -30;
+}} kern;
 """
     return font
 
@@ -718,9 +761,6 @@ def punctuation(put, box, hole, s, b):
         hole(s, 260 - s, 137 + b * 0.53, 320 - b),
     )
     dot = max(s, 29)
-
-    def rect(x, y, w, h):
-        return [(x, y), (x, y + h), (x + w, y + h), (x + w, y)]
 
     put(".", dot, rect(0, 0, dot, dot * 0.8))
     put(

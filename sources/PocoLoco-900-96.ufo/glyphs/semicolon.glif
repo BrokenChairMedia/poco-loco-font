@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="semicolon" format="2">
+  <advance width="245"/>
+  <unicode hex="003B"/>
+  <outline>
+    <contour>
+      <point x="94" y="0" type="line"/>
+      <point x="1" y="-114" type="line"/>
+      <point x="91" y="-114" type="line"/>
+      <point x="220" y="-22" type="line"/>
+      <point x="265" y="164" type="line"/>
+      <point x="59" y="164" type="line"/>
+      <point x="20" y="0" type="line"/>
+    </contour>
+    <contour>
+      <point x="311" y="359" type="line"/>
+      <point x="351" y="523" type="line"/>
+      <point x="145" y="523" type="line"/>
+      <point x="106" y="359" type="line"/>
+    </contour>
+  </outline>
+</glyph>

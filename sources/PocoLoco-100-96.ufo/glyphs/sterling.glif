@@ -1,0 +1,28 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="sterling" format="2">
+  <advance width="634"/>
+  <unicode hex="00A3"/>
+  <outline>
+    <contour>
+      <point x="615" y="0" type="line"/>
+      <point x="629" y="59" type="line"/>
+      <point x="185" y="52" type="line"/>
+      <point x="241" y="283" type="line"/>
+      <point x="586" y="289" type="line"/>
+      <point x="595" y="328" type="line"/>
+      <point x="250" y="321" type="line"/>
+      <point x="328" y="648" type="line"/>
+      <point x="752" y="654" type="line"/>
+      <point x="763" y="700" type="line"/>
+      <point x="334" y="700" type="line"/>
+      <point x="258" y="639" type="line"/>
+      <point x="181" y="315" type="line"/>
+      <point x="95" y="315" type="line"/>
+      <point x="86" y="276" type="line"/>
+      <point x="171" y="276" type="line"/>
+      <point x="118" y="52" type="line"/>
+      <point x="31" y="48" type="line"/>
+      <point x="20" y="0" type="line"/>
+    </contour>
+  </outline>
+</glyph>
