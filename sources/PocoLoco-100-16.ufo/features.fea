@@ -1,0 +1,9 @@
+languagesystem DFLT dflt;
+languagesystem latn dflt;
+feature kern {
+    pos [T V W Y] [A] -40;
+    pos A [T V W Y] -36;
+    pos [V W Y T] [period comma] -48;
+    pos L [V W Y T] -52;
+    pos [F P] [A period comma] -30;
+} kern;
