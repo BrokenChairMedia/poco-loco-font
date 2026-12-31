@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="Tau" format="2">
+  <advance width="648"/>
+  <unicode hex="03A4"/>
+  <anchor x="499" y="731" name="top"/>
+  <anchor x="318" y="-22" name="bottom"/>
+  <outline>
+    <contour>
+      <point x="186" y="632" type="line"/>
+      <point x="437" y="639" type="line"/>
+      <point x="283" y="0" type="line"/>
+      <point x="362" y="0" type="line"/>
+      <point x="516" y="641" type="line"/>
+      <point x="769" y="648" type="line"/>
+      <point x="782" y="700" type="line"/>
+      <point x="202" y="700" type="line"/>
+    </contour>
+  </outline>
+</glyph>

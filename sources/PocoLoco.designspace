@@ -1,0 +1,101 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<designspace format="5.0">
+  <axes>
+    <axis tag="wght" name="Weight" minimum="100" maximum="900" default="400"/>
+    <axis tag="opsz" name="Optical size" minimum="16" maximum="96" default="96"/>
+  </axes>
+  <sources>
+    <source filename="PocoLoco-400-96.ufo" name="PocoLoco-400-96" familyname="Poco Loco" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </source>
+    <source filename="PocoLoco-100-96.ufo" name="PocoLoco-100-96" familyname="Poco Loco" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </source>
+    <source filename="PocoLoco-900-96.ufo" name="PocoLoco-900-96" familyname="Poco Loco" stylename="Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </source>
+    <source filename="PocoLoco-400-16.ufo" name="PocoLoco-400-16" familyname="Poco Loco" stylename="Regular Small">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="16"/>
+      </location>
+    </source>
+    <source filename="PocoLoco-100-16.ufo" name="PocoLoco-100-16" familyname="Poco Loco" stylename="Thin Small">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Optical size" xvalue="16"/>
+      </location>
+    </source>
+    <source filename="PocoLoco-900-16.ufo" name="PocoLoco-900-16" familyname="Poco Loco" stylename="Black Small">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="16"/>
+      </location>
+    </source>
+  </sources>
+  <instances>
+    <instance familyname="Poco Loco" stylename="Thin">
+      <location>
+        <dimension name="Weight" xvalue="100"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </instance>
+    <instance familyname="Poco Loco" stylename="ExtraLight">
+      <location>
+        <dimension name="Weight" xvalue="200"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </instance>
+    <instance familyname="Poco Loco" stylename="Light">
+      <location>
+        <dimension name="Weight" xvalue="300"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </instance>
+    <instance familyname="Poco Loco" stylename="Regular">
+      <location>
+        <dimension name="Weight" xvalue="400"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </instance>
+    <instance familyname="Poco Loco" stylename="Medium">
+      <location>
+        <dimension name="Weight" xvalue="500"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </instance>
+    <instance familyname="Poco Loco" stylename="SemiBold">
+      <location>
+        <dimension name="Weight" xvalue="600"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </instance>
+    <instance familyname="Poco Loco" stylename="Bold">
+      <location>
+        <dimension name="Weight" xvalue="700"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </instance>
+    <instance familyname="Poco Loco" stylename="ExtraBold">
+      <location>
+        <dimension name="Weight" xvalue="800"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </instance>
+    <instance familyname="Poco Loco" stylename="Black">
+      <location>
+        <dimension name="Weight" xvalue="900"/>
+        <dimension name="Optical size" xvalue="96"/>
+      </location>
+    </instance>
+  </instances>
+</designspace>

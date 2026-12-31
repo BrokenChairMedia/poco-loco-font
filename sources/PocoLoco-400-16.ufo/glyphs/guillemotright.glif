@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<glyph name="guillemotright" format="2">
+  <advance width="641"/>
+  <unicode hex="00BB"/>
+  <outline>
+    <contour>
+      <point x="679" y="300" type="line"/>
+      <point x="701" y="391" type="line"/>
+      <point x="581" y="584" type="line"/>
+      <point x="476" y="584" type="line"/>
+      <point x="605" y="346" type="line"/>
+      <point x="362" y="107" type="line"/>
+      <point x="467" y="107" type="line"/>
+    </contour>
+    <contour>
+      <point x="377" y="300" type="line"/>
+      <point x="399" y="391" type="line"/>
+      <point x="279" y="584" type="line"/>
+      <point x="174" y="584" type="line"/>
+      <point x="303" y="346" type="line"/>
+      <point x="60" y="107" type="line"/>
+      <point x="165" y="107" type="line"/>
+    </contour>
+  </outline>
+</glyph>
